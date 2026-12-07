@@ -1,7 +1,7 @@
 {
-  "version": "0.3.13",
-  "release_date": "2026-10-21",
+  "version": "0.3.14",
+  "release_date": "2026-12-05",
   "notes": "Mejoras y correcciones de Geotriturados Finanzas.",
   "download_url": "https://github.com/hsintaxis/APLICACION-ESCRITORIO-CONTABLE-GEOTRITURADOS-release/releases/latest/download/GeotrituradosFinanzas_Portable.zip",
-  "sha256": "657dcabccc5cea934b12e5e906175c7b663f2a0f36b40eb8cdae9df687bb7240"
+  "sha256": "d962765e1e1d0de215c3391545a501827b395416bbe61031634a707196bf3c3a"
 }
