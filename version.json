@@ -1,7 +1,7 @@
 {
-  "version": "0.3.14",
-  "release_date": "2026-12-05",
-  "notes": "Mejoras y correcciones de Geotriturados Finanzas.",
+  "version": "0.3.15",
+  "release_date": "2026-12-23",
+  "notes": "Subir facturas y abonos desde Excel, Estado de resultados, cuánto debe cada cliente, cruces con inventario y correcciones. Sincronización entre computadores corregida y más rápida. Actualice todos los equipos.",
   "download_url": "https://github.com/hsintaxis/APLICACION-ESCRITORIO-CONTABLE-GEOTRITURADOS-release/releases/latest/download/GeotrituradosFinanzas_Portable.zip",
-  "sha256": "d962765e1e1d0de215c3391545a501827b395416bbe61031634a707196bf3c3a"
+  "sha256": "5f1d87ff6cc94fb5ef18327a363b448860f145e71c6a513fb3a27b7c8b4cb91e"
 }
