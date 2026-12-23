@@ -1,7 +1,7 @@
 {
-  "version": "0.3.15",
+  "version": "0.3.16",
   "release_date": "2026-12-23",
-  "notes": "Subir facturas y abonos desde Excel, Estado de resultados, cuánto debe cada cliente, cruces con inventario y correcciones. Sincronización entre computadores corregida y más rápida. Actualice todos los equipos.",
+  "notes": "Inventario por equipo: diga una vez de quién es cada máquina y lo que sacó se carga a la cuenta del cliente o se descuenta al proveedor. Crear clientes sin NIT, precios de compra del inventario y cruce de un clic. Incluye la carga de facturas desde Excel y el Estado de resultados. Actualice todos los equipos el mismo día.",
   "download_url": "https://github.com/hsintaxis/APLICACION-ESCRITORIO-CONTABLE-GEOTRITURADOS-release/releases/latest/download/GeotrituradosFinanzas_Portable.zip",
-  "sha256": "5f1d87ff6cc94fb5ef18327a363b448860f145e71c6a513fb3a27b7c8b4cb91e"
+  "sha256": "4a6a4050f4287ed649f071e409ad7f1656fb8227037615cf55ba92e85e1db3e5"
 }
