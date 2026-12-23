@@ -1,7 +1,7 @@
 {
-  "version": "0.3.16",
+  "version": "0.3.17",
   "release_date": "2026-12-23",
-  "notes": "Inventario por equipo: diga una vez de quién es cada máquina y lo que sacó se carga a la cuenta del cliente o se descuenta al proveedor. Crear clientes sin NIT, precios de compra del inventario y cruce de un clic. Incluye la carga de facturas desde Excel y el Estado de resultados. Actualice todos los equipos el mismo día.",
+  "notes": "El ACPM sin precio se propone a lo que se pagó en la compra, no al precio de referencia. Inventario por equipo: diga una vez de quién es cada máquina y lo que sacó se carga a la cuenta del cliente o se descuenta al proveedor. Crear clientes sin NIT, precios de compra del inventario y cruce de un clic. Incluye la carga de facturas desde Excel y el Estado de resultados. Actualice todos los equipos el mismo día.",
   "download_url": "https://github.com/hsintaxis/APLICACION-ESCRITORIO-CONTABLE-GEOTRITURADOS-release/releases/latest/download/GeotrituradosFinanzas_Portable.zip",
-  "sha256": "4a6a4050f4287ed649f071e409ad7f1656fb8227037615cf55ba92e85e1db3e5"
+  "sha256": "3d61c0dedc596c57f92d7009446ded5533f757f8581f60179dc4e9acce30ac00"
 }
